@@ -49,7 +49,7 @@ The dataset is retrieved programmatically using `ucimlrepo`.
 
 ### Class Distribution
 
-![Class Distribution](figures/class_distribution.png)
+![Class Distribution](figures/Class_distribution.png)
 
 
 ## Methodology
@@ -99,11 +99,11 @@ Logistic Regression was selected as the primary model based on cross-validation 
 
 ### Confusion Matrices
 
-![Confusion Matrices](figures/confusion_matrices.png)
+![Confusion Matrices](figures/Confusion_matrices.png)
 
 ### ROC Curves
 
-![ROC Curves](figures/roc_curves.png)
+![ROC Curves](figures/Roc_curves.png)
 
 ## Model Interpretability
 
@@ -126,7 +126,7 @@ Haematological and renal measurements emerged as important contributors to CKD c
 
 ### Individual Permutation Importance
 
-![Permutation Importance](figures/permutation_importance.png)
+![Permutation Importance](figures/Permutation_importance.png)
 
 ## Robustness and Sensitivity Analysis
 
@@ -151,7 +151,7 @@ All three classifiers maintained mean cross-validation accuracy above 96% after 
 
 This finding does not establish early detection capability or independence from other disease-related clinical measurements.
 
-![Diagnostic Ablation](figures/diagnostic_ablation.png)
+![Diagnostic Ablation](figures/Diagnostic_ablation.png)
 
 ### Grouped Permutation Importance
 
