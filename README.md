@@ -51,9 +51,6 @@ The dataset is retrieved programmatically using `ucimlrepo`.
 
 ![Class Distribution](figures/class_distribution.png)
 
-### Missing Values
-
-![Missing Values](figures/missing_values.png)
 
 ## Methodology
 
