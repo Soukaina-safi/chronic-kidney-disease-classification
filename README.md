@@ -128,15 +128,6 @@ Haematological and renal measurements emerged as important contributors to CKD c
 
 ![Permutation Importance](figures/Permutation_importance.png)
 
-## Robustness and Sensitivity Analysis
-
-### Laboratory Measurement Sensitivity
-
-Potentially questionable laboratory measurements were investigated to assess their influence on model performance.
-
-The evaluated modification produced minimal changes in cross-validation performance. However, the experiment represents a limited local sensitivity assessment.
-
-![Laboratory Sensitivity](figures/laboratory_sensitivity.png)
 
 ### Diagnostic Feature Ablation
 
