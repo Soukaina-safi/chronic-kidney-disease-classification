@@ -1,0 +1,4 @@
+Accuracy,Precision,Sensitivity,Specificity,F1-score,ROC-AUC,Average Precision
+0.9875,1.0,0.98,1.0,0.98989898989899,1.0,1.0
+1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1.0,1.0,1.0,1.0,1.0,1.0,1.0
